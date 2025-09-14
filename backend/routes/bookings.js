@@ -1,0 +1,1 @@
+const express=require('express');const router=express.Router();router.post('/',(req,res)=>{res.json({status:'ok',bookingId:123})});module.exports=router;

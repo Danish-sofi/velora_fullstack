@@ -1,0 +1,1 @@
+export default function Packages(){return <h1>Our Packages</h1>}
